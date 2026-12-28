@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -247,14 +248,32 @@ def registrar_status(linhas: list[str], agora: dt.datetime) -> None:
     print(conteudo)
 
 
+def detectar_git_exe() -> str | None:
+    encontrado = shutil.which("git")
+    if encontrado:
+        return encontrado
+    for candidato in (
+        Path(r"C:\Program Files\Git\cmd\git.exe"),
+        Path(r"C:\Program Files (x86)\Git\cmd\git.exe"),
+    ):
+        if candidato.exists():
+            return str(candidato)
+    return None
+
+
 def executar_git_sync(avisos: list[str], sem_push: bool = False) -> None:
     if not (BASE_DIR / ".git").exists():
         avisos.append("Git: repositório .git ainda não inicializado — pulando sync automático.")
         return
 
+    git_exe = detectar_git_exe()
+    if not git_exe:
+        avisos.append("Git: executável git não encontrado no sistema — pulando sync automático.")
+        return
+
     def run_git(args: list[str]) -> subprocess.CompletedProcess[str]:
         return subprocess.run(
-            ["git", *args],
+            [git_exe, *args],
             cwd=str(BASE_DIR),
             capture_output=True,
             text=True,
