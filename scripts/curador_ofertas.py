@@ -27,7 +27,6 @@ from scripts.adapters.base import (  # noqa: E402
 )
 from scripts.adapters.mercadolivre import MercadoLivreAdapter  # noqa: E402
 from scripts.adapters.shopee import ShopeeAdapter  # noqa: E402
-from scripts.adapters.tiktok import TikTokShopAdapter  # noqa: E402
 from scripts.common import (  # noqa: E402
     BASE_DIR,
     DATA_DIR,
@@ -67,13 +66,13 @@ def detectar_chrome_exe() -> str | None:
 def abrir_modo_login() -> None:
     """Abre o Google Chrome real (ou Chromium) usando ./browser_profile para login seguro."""
     BROWSER_PROFILE_DIR.mkdir(parents=True, exist_ok=True)
-    adapters = [MercadoLivreAdapter(), ShopeeAdapter(), TikTokShopAdapter()]
+    adapters = [MercadoLivreAdapter(), ShopeeAdapter()]
     urls = [a.login_url for a in adapters]
 
     chrome_exe = detectar_chrome_exe()
     if chrome_exe:
         print("[LOGIN] Abrindo Google Chrome oficial com perfil persistente em:", BROWSER_PROFILE_DIR)
-        print("[LOGIN] Faça login/cadastro nas 3 abas e feche o Chrome quando concluir.")
+        print("[LOGIN] Faça login/cadastro no Mercado Livre e na Shopee e feche o Chrome quando concluir.")
         cmd = [
             chrome_exe,
             f"--user-data-dir={BROWSER_PROFILE_DIR}",
@@ -310,7 +309,6 @@ def executar_curadoria(sem_push: bool = False) -> None:
     adapters_mapa = {
         "Mercado Livre": MercadoLivreAdapter(),
         "Shopee": ShopeeAdapter(),
-        "TikTok Shop": TikTokShopAdapter(),
     }
 
     BROWSER_PROFILE_DIR.mkdir(parents=True, exist_ok=True)
@@ -349,21 +347,24 @@ def executar_curadoria(sem_push: bool = False) -> None:
 
             if not motivo_desativar and oferta.get("origem") != "exemplo_inicial":
                 plat = normalizar_plataforma(oferta.get("plataforma", ""))
-                adapter = adapters_mapa[plat]
-                try:
-                    res = adapter.auditar_oferta(page, oferta)
-                    if not res.disponivel:
-                        motivo_desativar = f"Link indisponível ({res.motivo})"
-                    elif res.preco_atual and oferta.get("preco_atual"):
-                        if res.preco_atual > float(oferta["preco_atual"]) * LIMITE_AUMENTO_PRECO:
-                            motivo_desativar = (
-                                f"Preço subiu >20% ({formatar_brl(oferta['preco_atual'])} -> {formatar_brl(res.preco_atual)})"
-                            )
-                        else:
-                            oferta["preco_atual"] = round(res.preco_atual, 2)
-                            oferta["verificado_em"] = agora.isoformat()
-                except PlataformaBloqueadaError as exc:
-                    avisos.append(f"[AVISO AUDITORIA] {exc}")
+                adapter = adapters_mapa.get(plat)
+                if not adapter:
+                    motivo_desativar = f"Plataforma '{plat}' desativada"
+                else:
+                    try:
+                        res = adapter.auditar_oferta(page, oferta)
+                        if not res.disponivel:
+                            motivo_desativar = f"Link indisponível ({res.motivo})"
+                        elif res.preco_atual and oferta.get("preco_atual"):
+                            if res.preco_atual > float(oferta["preco_atual"]) * LIMITE_AUMENTO_PRECO:
+                                motivo_desativar = (
+                                    f"Preço subiu >20% ({formatar_brl(oferta['preco_atual'])} -> {formatar_brl(res.preco_atual)})"
+                                )
+                            else:
+                                oferta["preco_atual"] = round(res.preco_atual, 2)
+                                oferta["verificado_em"] = agora.isoformat()
+                    except PlataformaBloqueadaError as exc:
+                        avisos.append(f"[AVISO AUDITORIA] {exc}")
 
             if motivo_desativar:
                 oferta["ativo"] = False
@@ -388,7 +389,9 @@ def executar_curadoria(sem_push: bool = False) -> None:
         if faltam > 0:
             contagem_plat = {k: 0 for k in adapters_mapa}
             for o in ativas:
-                contagem_plat[normalizar_plataforma(o.get("plataforma", ""))] += 1
+                p_norm = normalizar_plataforma(o.get("plataforma", ""))
+                if p_norm in contagem_plat:
+                    contagem_plat[p_norm] += 1
 
             # Ordena plataformas com menos ofertas ativas primeiro
             ordem_busca = sorted(adapters_mapa.keys(), key=lambda k: contagem_plat[k])
@@ -452,7 +455,7 @@ def executar_curadoria(sem_push: bool = False) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Curador autonomo de ofertas afiliadas (ML, Shopee, TikTok Shop).")
+    parser = argparse.ArgumentParser(description="Curador autonomo de ofertas afiliadas (Mercado Livre e Shopee).")
     parser.add_argument("--login", action="store_true", help="Abre navegador visivel para login inicial nas contas.")
     parser.add_argument("--sem-push", action="store_true", help="Nao executa git push ao final.")
     args = parser.parse_args()

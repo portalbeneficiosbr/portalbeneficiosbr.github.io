@@ -1,6 +1,6 @@
 # Portal Benefícios BR
 
-Portal estático gratuito (GitHub Pages) sobre **Benefícios Sociais e Direitos Trabalhistas no Brasil** (Bolsa Família, CadÚnico, Pé-de-Meia, BPC/LOAS, Auxílio Gás, Tarifa Social, PIS/PASEP, FGTS e INSS), com monetização 100% focada em links de afiliados (**Mercado Livre, Shopee e TikTok Shop**).
+Portal estático gratuito (GitHub Pages) sobre **Benefícios Sociais e Direitos Trabalhistas no Brasil** (Bolsa Família, CadÚnico, Pé-de-Meia, BPC/LOAS, Auxílio Gás, Tarifa Social, PIS/PASEP, FGTS e INSS), com monetização 100% focada em links de afiliados (**Mercado Livre e Shopee**).
 
 > **Aviso Legal:** Portal informativo independente. Não possui vínculo com o Governo Federal, Caixa Econômica Federal ou INSS.
 
@@ -47,7 +47,7 @@ cd C:\portal-beneficios-br
 .\venv\Scripts\python.exe scripts\curador_ofertas.py --login
 ```
 
-Faça login no **Mercado Livre**, **Shopee Afiliados** e **TikTok Shop** no navegador aberto (as sessões ficam salvas em `browser_profile/`, fora do Git). Depois, agende a execução automática diária às **08:30**:
+Faça login no **Mercado Livre** e na **Shopee Afiliados** no navegador aberto (as sessões ficam salvas em `browser_profile/`, fora do Git). Depois, agende a execução automática diária às **08:30**:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File C:\portal-beneficios-br\scripts\agendar_windows.ps1

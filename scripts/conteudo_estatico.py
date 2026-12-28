@@ -213,7 +213,7 @@ PAGINAS_INSTITUCIONAIS = {
             {
                 "titulo": "Como o Portal se Mantém Gratuito",
                 "paragrafos": [
-                    "Para manter o conteúdo gratuito e sem poluição visual de anúncios invasivos, utilizamos links de afiliados do Mercado Livre, Shopee e TikTok Shop na seção 'Achadinhos para Economizar em Casa'. Se você clicar e comprar um produto por esses links, podemos receber uma pequena comissão da loja, sem nenhum acréscimo no valor pago por você."
+                    "Para manter o conteúdo gratuito e sem poluição visual de anúncios invasivos, utilizamos links de afiliados do Mercado Livre e da Shopee na seção 'Achadinhos para Economizar em Casa'. Se você clicar e comprar um produto por esses links, podemos receber uma pequena comissão da loja, sem nenhum acréscimo no valor pago por você."
                 ]
             }
         ]
@@ -238,7 +238,7 @@ PAGINAS_INSTITUCIONAIS = {
             {
                 "titulo": "Links de Afiliados e Sites Externos",
                 "paragrafos": [
-                    "Este portal é mantido por meio de programas de afiliados do Mercado Livre, Shopee e TikTok Shop. Todos os links comerciais são identificados como patrocinados (rel='sponsored'). Ao clicar nesses links ou em links para fontes oficiais de notícias, você será direcionado a sites de terceiros sujeitos às suas próprias políticas de privacidade e cookies."
+                    "Este portal é mantido por meio de programas de afiliados do Mercado Livre e da Shopee. Todos os links comerciais são identificados como patrocinados (rel='sponsored'). Ao clicar nesses links ou em links para fontes oficiais de notícias, você será direcionado a sites de terceiros sujeitos às suas próprias políticas de privacidade e cookies."
                 ]
             },
             {
@@ -269,7 +269,7 @@ PAGINAS_INSTITUCIONAIS = {
             {
                 "titulo": "3. Ofertas e Links de Afiliados",
                 "paragrafos": [
-                    "As ofertas exibidas no portal são recomendações de produtos vendidos por terceiros no Mercado Livre, Shopee e TikTok Shop. Preços, descontos, frete, disponibilidade de estoque e garantia são de inteira responsabilidade das plataformas e vendedores anunciantes, podendo mudar sem aviso prévio."
+                    "As ofertas exibidas no portal são recomendações de produtos vendidos por terceiros no Mercado Livre e na Shopee. Preços, descontos, frete, disponibilidade de estoque e garantia são de inteira responsabilidade das plataformas e vendedores anunciantes, podendo mudar sem aviso prévio."
                 ]
             },
             {

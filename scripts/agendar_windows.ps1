@@ -35,7 +35,7 @@ Register-ScheduledTask `
     -Trigger $Trigger `
     -Settings $Settings `
     -Principal $Principal `
-    -Description "Audita, rotaciona e publica ofertas afiliadas (ML, Shopee e TikTok Shop) para o Portal Beneficios BR diariamente as 08:30." `
+    -Description "Audita, rotaciona e publica ofertas afiliadas (Mercado Livre e Shopee) para o Portal Beneficios BR diariamente as 08:30." `
     -Force | Out-Null
 
 Write-Host "[OK] Tarefa '$TaskName' agendada com sucesso para rodar todo dia as 08:30!" -ForegroundColor Green
