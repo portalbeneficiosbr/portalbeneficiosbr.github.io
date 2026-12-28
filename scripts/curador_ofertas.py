@@ -75,11 +75,16 @@ def abrir_modo_login() -> None:
                 page.goto(adapter.login_url, wait_until="domcontentloaded", timeout=30000)
             except Exception as exc:
                 print(f"[AVISO] Não foi possível abrir {adapter.login_url}: {exc}")
+        print("[LOGIN] Navegador aberto! Conclua os logins/cadastros e feche a janela do Chromium ao terminar.")
         try:
-            input("Pressione ENTER após concluir os logins nas plataformas para salvar a sessão...")
-        except EOFError:
+            while len(ctx.pages) > 0:
+                ctx.pages[0].wait_for_timeout(1000)
+        except Exception:
             pass
-        ctx.close()
+        try:
+            ctx.close()
+        except Exception:
+            pass
     print("[OK] Sessões salvas em browser_profile/.")
 
 
