@@ -1,5 +1,78 @@
 {
-  "gerado_em": "27/12/2026 às 21:35 (Brasília)",
-  "total_ofertas": 0,
-  "pauta": []
+  "gerado_em": "27/12/2026 às 21:36 (Brasília)",
+  "total_ofertas": 6,
+  "pauta": [
+    {
+      "id": "ml-borrifador-azeite-2em1",
+      "plataforma": "Mercado Livre",
+      "produto": "Borrifador e Dosador de Azeite 2 em 1 Vidro 470mL",
+      "preco_atual": "R$ 19,90",
+      "preco_original": "R$ 29,00",
+      "desconto_pct": 31,
+      "link_afiliado": "https://meli.la/26LmSPM",
+      "imagem_local": "docs/assets/ofertas/ml-borrifador-azeite-2em1.webp",
+      "gancho_video": "Olha esse achadinho da Mercado Livre com 31% de desconto para economizar em casa por R$ 19,90!",
+      "legenda_sugerida": "Borrifador e Dosador de Azeite 2 em 1 Vidro 470mL por apenas R$ 19,90 (31% OFF na Mercado Livre). Link na bio / comentários! #achadinhos #economiadomestica #casa #ofertas"
+    },
+    {
+      "id": "ml-kit-5-prateleiras-banheiro",
+      "plataforma": "Mercado Livre",
+      "produto": "Kit 5 Prateleiras de Banheiro Suporte Porta Shampoo",
+      "preco_atual": "R$ 39,90",
+      "preco_original": "R$ 62,00",
+      "desconto_pct": 36,
+      "link_afiliado": "https://meli.la/1yKE2dq",
+      "imagem_local": "docs/assets/ofertas/ml-kit-5-prateleiras-banheiro.webp",
+      "gancho_video": "Olha esse achadinho da Mercado Livre com 36% de desconto para economizar em casa por R$ 39,90!",
+      "legenda_sugerida": "Kit 5 Prateleiras de Banheiro Suporte Porta Shampoo por apenas R$ 39,90 (36% OFF na Mercado Livre). Link na bio / comentários! #achadinhos #economiadomestica #casa #ofertas"
+    },
+    {
+      "id": "ml-rolo-adesivo-marmore",
+      "plataforma": "Mercado Livre",
+      "produto": "Rolo Placas Adesivas Mármore Branco 60x300cm",
+      "preco_atual": "R$ 43,99",
+      "preco_original": "R$ 93,00",
+      "desconto_pct": 53,
+      "link_afiliado": "https://meli.la/1TzmfuE",
+      "imagem_local": "docs/assets/ofertas/ml-rolo-adesivo-marmore.webp",
+      "gancho_video": "Olha esse achadinho da Mercado Livre com 53% de desconto para economizar em casa por R$ 43,99!",
+      "legenda_sugerida": "Rolo Placas Adesivas Mármore Branco 60x300cm por apenas R$ 43,99 (53% OFF na Mercado Livre). Link na bio / comentários! #achadinhos #economiadomestica #casa #ofertas"
+    },
+    {
+      "id": "ml-cobre-leito-queen-rose",
+      "plataforma": "Mercado Livre",
+      "produto": "Cobre Leito Matelado Queen Laura Enxovais Rosê",
+      "preco_atual": "R$ 45,90",
+      "preco_original": "R$ 78,00",
+      "desconto_pct": 41,
+      "link_afiliado": "https://meli.la/1Ffqn3w",
+      "imagem_local": "docs/assets/ofertas/ml-cobre-leito-queen-rose.webp",
+      "gancho_video": "Olha esse achadinho da Mercado Livre com 41% de desconto para economizar em casa por R$ 45,90!",
+      "legenda_sugerida": "Cobre Leito Matelado Queen Laura Enxovais Rosê por apenas R$ 45,90 (41% OFF na Mercado Livre). Link na bio / comentários! #achadinhos #economiadomestica #casa #ofertas"
+    },
+    {
+      "id": "ml-difusor-umidificador-500ml",
+      "plataforma": "Mercado Livre",
+      "produto": "Difusor Aromatizador Umidificador 500mL + Essência",
+      "preco_atual": "R$ 62,99",
+      "preco_original": "R$ 74,00",
+      "desconto_pct": 15,
+      "link_afiliado": "https://meli.la/2F6imoS",
+      "imagem_local": "docs/assets/ofertas/ml-difusor-umidificador-500ml.webp",
+      "gancho_video": "Olha esse achadinho da Mercado Livre com 15% de desconto para economizar em casa por R$ 62,99!",
+      "legenda_sugerida": "Difusor Aromatizador Umidificador 500mL + Essência por apenas R$ 62,99 (15% OFF na Mercado Livre). Link na bio / comentários! #achadinhos #economiadomestica #casa #ofertas"
+    },
+    {
+      "id": "ml-liquidificador-mondial-550w",
+      "plataforma": "Mercado Livre",
+      "produto": "Liquidificador Mondial Turbo Power 550W L-99 FR",
+      "preco_atual": "R$ 100,65",
+      "preco_original": "R$ 172,00",
+      "desconto_pct": 41,
+      "link_afiliado": "https://meli.la/1D9mzUd",
+      "imagem_local": "docs/assets/ofertas/ml-liquidificador-mondial-550w.webp",
+      "gancho_video": "Olha esse achadinho da Mercado Livre com 41% de desconto para economizar em casa por R$ 100,65!",
+      "legenda_sugerida": "Liquidificador Mondial Turbo Power 550W L-99 FR por apenas R$ 100,65 (41% OFF na Mercado Livre). Link na bio / comentários! #achadinhos #economiadomestica #casa #ofertas"
+    }
+  ]
 }
