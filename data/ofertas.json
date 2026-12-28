@@ -10,12 +10,14 @@
     "badge": "Mais Vendido",
     "url_produto": "https://www.mercadolivre.com.br/social/movi7278613?matt_word=movi7278613&matt_tool=17813635&forceInApp=true&ref=BFNH2aiA96pc6z4ozc6I5YUL3NfgKBQ17VNDCNxeLrsVm5qUtpJ0d4CQZZjgx%2BlCajw4wu52QEG5W2A83PbEooC86xEiT%2FGKiTB7suEFVpcuFgqEYO4SDU%2FCXJsbc2Jj5aJJvT1VBYGIre1gv6LqX7L8ajRwTvghX6FenBfeOtwT5XQPH37X5utAT%2BKYmWod%2BBcrezgVh%2Fo136T5ErarOVXRcZnxXGBCaHUT1%2BkIUqgXMHf69e6M0ZGIRjDGL8i9QcV%2Byg%3D%3D",
     "link_afiliado": "https://meli.la/26LmSPM",
-    "ativo": true,
+    "ativo": false,
     "prioridade": 1,
     "origem": "mercadolivre_afiliado_real",
     "categoria": "Economia em Casa",
     "adicionado_em": "2026-12-27T21:02:54.629415-03:00",
-    "verificado_em": "2026-12-27T21:02:54.629415-03:00"
+    "verificado_em": "2026-12-27T21:02:54.629415-03:00",
+    "desativado_em": "2026-12-27T21:34:40.838577-03:00",
+    "motivo_desativacao": "Link indisponível (HTTP 403)"
   },
   {
     "id": "ml-kit-5-prateleiras-banheiro",
@@ -28,12 +30,14 @@
     "badge": "Organização",
     "url_produto": "https://www.mercadolivre.com.br/social/movi7278613?matt_word=movi7278613&matt_tool=17813635&forceInApp=true&ref=BFWniCDfQPto4rNy%2FUBMLd1GP8tMgZWZBygsKoHpoalCq8RvvJa0YA7l4heOUkLSCSiAYzP%2FSPJ0e1onDAiV4KyhwH7dvpXCETfiUmVxrp9bcEjbm5PRSidS68W7XBS9bjoCPzRphDhi7e3w%2FRv60HpDfQUtht1ueMI4uv1EnGgMJlngREf096hyUHjOa5MteLOSxOwXAv%2Fc7x%2BBgvkpRsxiBo3gynEJgR5EsGDECjT4v4aTfdtFfvmWZPeZxGtibmUX",
     "link_afiliado": "https://meli.la/1yKE2dq",
-    "ativo": true,
+    "ativo": false,
     "prioridade": 2,
     "origem": "mercadolivre_afiliado_real",
     "categoria": "Economia em Casa",
     "adicionado_em": "2026-12-27T21:02:54.629415-03:00",
-    "verificado_em": "2026-12-27T21:02:54.629415-03:00"
+    "verificado_em": "2026-12-27T21:02:54.629415-03:00",
+    "desativado_em": "2026-12-27T21:34:40.838577-03:00",
+    "motivo_desativacao": "Link indisponível (HTTP 403)"
   },
   {
     "id": "ml-rolo-adesivo-marmore",
@@ -46,12 +50,14 @@
     "badge": "Economia em Casa",
     "url_produto": "https://www.mercadolivre.com.br/social/movi7278613?matt_word=movi7278613&matt_tool=17813635&forceInApp=true&ref=BIxVfyDMbTwg2kxSp9%2BEwnwSinJnQucGhUPsyraIJyGOm9rxJPF7V%2FpfQjO6H%2F%2Fl7IPebuqnd8U5Xm41vBHyMPEVpgIVkot4RvF8%2FIOQowwCEHDpvhE9E1DAlwfNp5p%2FqAzE%2BVE044cvhSlb2HLR7KL8bJwNJAnwlcRkiNN6JboFH4JJyXyoLnX8ujuD7Hdhi%2BMINEIy4GFaA4XR9WKe530ZH9F2sfUW8OOd5htva9T2wZRTPyJcRMNvzFLNUhp%2F%2BwCf",
     "link_afiliado": "https://meli.la/1TzmfuE",
-    "ativo": true,
+    "ativo": false,
     "prioridade": 3,
     "origem": "mercadolivre_afiliado_real",
     "categoria": "Economia em Casa",
     "adicionado_em": "2026-12-27T21:02:54.629415-03:00",
-    "verificado_em": "2026-12-27T21:02:54.629415-03:00"
+    "verificado_em": "2026-12-27T21:02:54.629415-03:00",
+    "desativado_em": "2026-12-27T21:34:40.838577-03:00",
+    "motivo_desativacao": "Link indisponível (HTTP 403)"
   },
   {
     "id": "ml-cobre-leito-queen-rose",
@@ -64,12 +70,14 @@
     "badge": "Casa e Cama",
     "url_produto": "https://www.mercadolivre.com.br/social/movi7278613?matt_word=movi7278613&matt_tool=17813635&forceInApp=true&ref=BKVnhxkdJlUAARh1%2FBW%2FATC2LwenM01tBukkzjj2uEmVv2BidzfxTGCg48s21zbo46THEMRpEyZ4QPO3IBFiWPy0xWEMyW3AqXiTsFU95V9yw1Vs%2BWcCLbKgBjOzS4KX4EWaBATawYkg7wPaKXB7hJL1bK7iWJ%2FW2YKfSX8bDE9Pli%2FFRvQAyKcS%2FXwda4rXAMNqnzQsjopHSQjVzpRoNZnDZDEy%2FmfOEDNFSksFqstCoG0tHop2MeRVd6DYDR3qWWprxA%3D%3D",
     "link_afiliado": "https://meli.la/1Ffqn3w",
-    "ativo": true,
+    "ativo": false,
     "prioridade": 4,
     "origem": "mercadolivre_afiliado_real",
     "categoria": "Economia em Casa",
     "adicionado_em": "2026-12-27T21:02:54.629415-03:00",
-    "verificado_em": "2026-12-27T21:02:54.629415-03:00"
+    "verificado_em": "2026-12-27T21:02:54.629415-03:00",
+    "desativado_em": "2026-12-27T21:34:40.838577-03:00",
+    "motivo_desativacao": "Link indisponível (HTTP 403)"
   },
   {
     "id": "ml-difusor-umidificador-500ml",
@@ -82,12 +90,14 @@
     "badge": "Bem-Estar",
     "url_produto": "https://www.mercadolivre.com.br/social/movi7278613?matt_word=movi7278613&matt_tool=17813635&forceInApp=true&ref=BGCbl9tJV%2F%2FqJpzwQWh1Yc0noNA9SYoNOIooTdsUGyA4ua4RJ7X19U5pptYynzsG%2Fhg18LYdfnT%2FLRUI6DonSnSZm2t4mUkf23iXDLteHnpGJboy3aoYs4UjNWlcwhAdTRcZR%2FoC5mtAXO5gBDJs08KNikbHdS5nlCU6g%2B%2FeyAb5b6%2Ffg74spvvFFeiyi2XkZ8U4joxjNRvw1TmcS8IqiJ%2BjR4l6H0%2BOYLqD5H8AuWU7NAkoSV7sUKKWn1ufPoRxQDpiuk924POQPBLN",
     "link_afiliado": "https://meli.la/2F6imoS",
-    "ativo": true,
+    "ativo": false,
     "prioridade": 5,
     "origem": "mercadolivre_afiliado_real",
     "categoria": "Economia em Casa",
     "adicionado_em": "2026-12-27T21:02:54.629415-03:00",
-    "verificado_em": "2026-12-27T21:02:54.629415-03:00"
+    "verificado_em": "2026-12-27T21:02:54.629415-03:00",
+    "desativado_em": "2026-12-27T21:34:40.838577-03:00",
+    "motivo_desativacao": "Link indisponível (HTTP 403)"
   },
   {
     "id": "ml-liquidificador-mondial-550w",
@@ -100,11 +110,13 @@
     "badge": "Cozinha",
     "url_produto": "https://www.mercadolivre.com.br/social/movi7278613?matt_word=movi7278613&matt_tool=17813635&forceInApp=true&ref=BE5Afk1sZ%2FgUEy3xWTG%2B0f%2BUqa30LNJKKjJyvOFJsPuwr%2Ba7znZdNJzAOjfc7j1vGzTmFGISLpuUBFFG87E%2BTTZnwLqqzptR%2FpiRBhkHdGvgSy5JkZCEBrn2zTGONtW8rmr6Rd5Sy8PUUHAbTNuw7OQOttt5rK3ocJX7c2uk4ofrFXCOKYvS2HKixH5Hr03hdPpQRfmVk%2BNZrOERuHZOnsCC%2BJhW%2F%2FDUKkz83plPiSrwxCMiuAnR8HNCdnX%2F73kWaeKn",
     "link_afiliado": "https://meli.la/1D9mzUd",
-    "ativo": true,
+    "ativo": false,
     "prioridade": 6,
     "origem": "mercadolivre_afiliado_real",
     "categoria": "Economia em Casa",
     "adicionado_em": "2026-12-27T21:02:54.629415-03:00",
-    "verificado_em": "2026-12-27T21:02:54.629415-03:00"
+    "verificado_em": "2026-12-27T21:02:54.629415-03:00",
+    "desativado_em": "2026-12-27T21:34:40.838577-03:00",
+    "motivo_desativacao": "Link indisponível (HTTP 403)"
   }
 ]
