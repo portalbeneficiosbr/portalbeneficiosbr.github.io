@@ -1,0 +1,214 @@
+{% extends "base.html" %}
+{% from "partials/oferta_card.html" import card_oferta %}
+
+{% block json_ld %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": {{ site_name | tojson }},
+  "url": {{ site_url | tojson }},
+  "inLanguage": "pt-BR",
+  "description": {{ meta_description | tojson }}
+}
+</script>
+{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="container">
+    <span class="hero-badge">Atualização diária • Horário de Brasília</span>
+    <h1>Benefícios Sociais e Direitos Trabalhistas no Brasil</h1>
+    <p class="hero-sub">Consulte datas do Bolsa Família pelo final do NIS, simule valores estimados, acompanhe notícias oficiais sobre CadÚnico, Pé-de-Meia, BPC/LOAS, Auxílio Gás, PIS/PASEP, FGTS e INSS e aproveite ofertas para economizar em casa.</p>
+
+    <div class="resumo-card" aria-label="Resumo do Dia">
+      <div class="resumo-meta">
+        <span>Resumo do Dia</span>
+        <span>Atualizado em {{ atualizado_em }}</span>
+      </div>
+      <p>{{ resumo_do_dia }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-label="Ferramentas Interativas">
+  <div class="container">
+    <div class="tools-grid">
+      <!-- Ferramenta 1: Consulta Rapida Calendario Bolsa Familia -->
+      <article id="calendario-nis" class="card tool-card">
+        <h2>Calendário Bolsa Família por NIS</h2>
+        <p class="tool-desc">Regra oficial da Caixa (2026/2027): últimos 10 dias úteis do mês e antecipação em dezembro.</p>
+        <div class="form-grid">
+          <div class="field">
+            <label for="cal-mes">Mês de pagamento</label>
+            <select id="cal-mes" name="mes"></select>
+          </div>
+          <div class="field">
+            <label for="cal-nis">Final do NIS</label>
+            <select id="cal-nis" name="nis">
+              <option value="1">NIS final 1</option>
+              <option value="2">NIS final 2</option>
+              <option value="3">NIS final 3</option>
+              <option value="4">NIS final 4</option>
+              <option value="5">NIS final 5</option>
+              <option value="6">NIS final 6</option>
+              <option value="7">NIS final 7</option>
+              <option value="8">NIS final 8</option>
+              <option value="9">NIS final 9</option>
+              <option value="0">NIS final 0</option>
+            </select>
+          </div>
+        </div>
+        <div id="cal-resultado" class="result-box" aria-live="polite">
+          Carregando datas do calendário...
+        </div>
+      </article>
+
+      <!-- Ferramenta 2: Calculadora Estimada do Bolsa Familia -->
+      <article id="calculadora" class="card tool-card">
+        <h2>Calculadora Estimada do Bolsa Família</h2>
+        <p class="tool-desc">Simule o valor mensal somando base (R$ 600) e adicionais familiares.</p>
+        <form id="calc-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="calc-criancas">Crianças (0 a 6 anos)</label>
+              <input id="calc-criancas" type="number" min="0" max="15" value="1" inputmode="numeric">
+            </div>
+            <div class="field">
+              <label for="calc-jovens">Jovens (7 a 18 anos)</label>
+              <input id="calc-jovens" type="number" min="0" max="15" value="0" inputmode="numeric">
+            </div>
+          </div>
+          <div class="field">
+            <label for="calc-gestantes">Gestantes ou nutrizes na família</label>
+            <input id="calc-gestantes" type="number" min="0" max="5" value="0" inputmode="numeric">
+          </div>
+          <button class="btn-primary" type="submit">Calcular valor estimado</button>
+        </form>
+        <div id="calc-resultado" class="result-box" aria-live="polite"></div>
+      </article>
+    </div>
+
+    {% if oferta_destaque %}
+    <!-- 1 card em destaque logo apos as ferramentas interativas -->
+    <div style="margin-top:20px" aria-label="Oferta em Destaque">
+      <div class="section-head">
+        <h2>Achadinho em Destaque para Economizar em Casa</h2>
+        <p class="section-sub">Seleção diária verificada • Link de afiliado</p>
+      </div>
+      {{ card_oferta(oferta_destaque, root_prefix, 'destaque') }}
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<section id="noticias" class="section">
+  <div class="container main-layout">
+    <div>
+      <div class="section-head">
+        <h2>Últimas Notícias de Benefícios e Direitos</h2>
+        <p class="section-sub">{{ noticias|length }} publicações recentes</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filtrar notícias por categoria">
+        <button class="filter-btn active" type="button" data-filter="todas">Todas</button>
+        {% for cat in categorias_disponiveis %}
+        <button class="filter-btn" type="button" data-filter="{{ cat }}">{{ cat }}</button>
+        {% endfor %}
+      </div>
+
+      <div class="news-list">
+        {% for item in noticias_parte_1 %}
+        <article class="card news-card" data-categoria="{{ item.categoria }}">
+          <div class="news-meta">
+            <span class="cat-pill">{{ item.categoria }}</span>
+            <time datetime="{{ item.data_iso }}">{{ item.data_br }}</time>
+            <span>Fonte: {{ item.fonte_nome }}</span>
+          </div>
+          <h3><a href="noticias/{{ item.slug }}.html">{{ item.titulo }}</a></h3>
+          <p>{{ item.resumo }}</p>
+          <a class="read-more" href="noticias/{{ item.slug }}.html">Ler guia completo →</a>
+        </article>
+        {% endfor %}
+      </div>
+
+      {% if ofertas_ativas %}
+      <!-- Grade completa de ofertas no meio do feed -->
+      <section id="ofertas" class="ofertas-section" aria-label="Vitrine de Ofertas">
+        <div class="section-head">
+          <h2>Achadinhos para Economizar em Casa</h2>
+          <p class="section-sub">Mercado Livre, Shopee e TikTok Shop</p>
+        </div>
+        <p class="ofertas-disclosure">Links patrocinados de afiliados: preços e estoque podem variar na loja parceira.</p>
+        <div class="ofertas-grid cols-3">
+          {% for oferta in ofertas_ativas %}
+            {{ card_oferta(oferta, root_prefix, 'grade') }}
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+
+      {% if noticias_parte_2 %}
+      <div class="news-list">
+        {% for item in noticias_parte_2 %}
+        <article class="card news-card" data-categoria="{{ item.categoria }}">
+          <div class="news-meta">
+            <span class="cat-pill">{{ item.categoria }}</span>
+            <time datetime="{{ item.data_iso }}">{{ item.data_br }}</time>
+            <span>Fonte: {{ item.fonte_nome }}</span>
+          </div>
+          <h3><a href="noticias/{{ item.slug }}.html">{{ item.titulo }}</a></h3>
+          <p>{{ item.resumo }}</p>
+          <a class="read-more" href="noticias/{{ item.slug }}.html">Ler guia completo →</a>
+        </article>
+        {% endfor %}
+      </div>
+      {% endif %}
+
+      <!-- Guias Evergreen -->
+      <section id="guias" class="section" style="padding-bottom:0">
+        <div class="section-head">
+          <h2>Guias Completos e Regras Oficiais</h2>
+          <p class="section-sub">Tire suas dúvidas passo a passo</p>
+        </div>
+        <div class="guides-grid">
+          {% for guia in guias %}
+          <article class="card guide-card">
+            <span class="cat-pill">{{ guia.categoria }}</span>
+            <h3><a href="guias/{{ guia.slug }}.html">{{ guia.titulo }}</a></h3>
+            <p>{{ guia.resumo }}</p>
+            <a class="read-more" href="guias/{{ guia.slug }}.html">Abrir guia →</a>
+          </article>
+          {% endfor %}
+        </div>
+      </section>
+    </div>
+
+    <!-- Barra lateral fixa (desktop) -->
+    <aside class="sidebar-sticky sidebar-box" aria-label="Ofertas e atalhos rápidos">
+      <div class="card">
+        <h2 style="margin:0 0 8px;font-size:1.05rem;color:var(--primary)">Economize Hoje</h2>
+        <p class="ofertas-disclosure">Seleção compacta de afiliados</p>
+        <div class="sidebar-box">
+          {% for oferta in ofertas_sidebar %}
+            {{ card_oferta(oferta, root_prefix, 'compacta') }}
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 style="margin:0 0 8px;font-size:1.05rem;color:var(--primary)">Atalhos Úteis</h2>
+        <ul style="margin:0;padding-left:18px;font-size:0.9rem;display:grid;gap:6px">
+          <li><a href="#calendario-nis">Consultar data pelo NIS</a></li>
+          <li><a href="#calculadora">Simular Bolsa Família</a></li>
+          <li><a href="guias/bolsa-familia-regras-e-valores.html">Regras do Bolsa Família</a></li>
+          <li><a href="guias/como-atualizar-cadunico.html">Atualizar o CadÚnico</a></li>
+          <li><a href="guias/pe-de-meia-como-funciona.html">Entender o Pé-de-Meia</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<script id="calendario-fallback" type="application/json">{{ calendario_json | safe }}</script>
+{% endblock %}

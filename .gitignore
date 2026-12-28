@@ -1,0 +1,23 @@
+# Ambiente virtual e Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Segredos e variáveis locais
+.env
+
+# Perfil persistente do Chromium (cookies/login de afiliados)
+browser_profile/
+
+# Logs e arquivos temporários
+logs/
+*.log
+*.tmp
+
+# SO / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

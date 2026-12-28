@@ -1,0 +1,128 @@
+{% extends "base.html" %}
+{% from "partials/oferta_card.html" import card_oferta %}
+
+{% block json_ld %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": {{ noticia.titulo | tojson }},
+  "description": {{ noticia.resumo | tojson }},
+  "datePublished": {{ noticia.data_iso | tojson }},
+  "dateModified": {{ noticia.atualizado_iso | default(noticia.data_iso) | tojson }},
+  "inLanguage": "pt-BR",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": {{ canonical_url | tojson }}
+  },
+  "author": {
+    "@type": "Organization",
+    "name": {{ site_name | tojson }}
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": {{ site_name | tojson }}
+  }
+}
+</script>
+{% endblock %}
+
+{% block content %}
+<div class="container">
+  <nav class="breadcrumbs" aria-label="Navegação estrutural">
+    <a href="{{ root_prefix }}index.html">Início</a>
+    <span>/</span>
+    <a href="{{ root_prefix }}index.html#noticias">Notícias</a>
+    <span>/</span>
+    <span>{{ noticia.categoria }}</span>
+  </nav>
+
+  <div class="main-layout">
+    <article class="card article-wrap">
+      <header class="article-header">
+        <div class="news-meta">
+          <span class="cat-pill">{{ noticia.categoria }}</span>
+          <time datetime="{{ noticia.data_iso }}">Publicado em {{ noticia.data_br }}</time>
+          <span>Fonte original: {{ noticia.fonte_nome }}</span>
+        </div>
+        <h1>{{ noticia.titulo }}</h1>
+      </header>
+
+      <div class="article-summary">
+        <strong>Resumo rápido:</strong> {{ noticia.resumo }}
+      </div>
+
+      <div class="article-body">
+        {% for paragrafo in noticia.paragrafos %}
+        <p>{{ paragrafo }}</p>
+        {% endfor %}
+
+        {% if noticia.o_que_muda %}
+        <h2>O que muda na prática</h2>
+        <ul>
+          {% for ponto in noticia.o_que_muda %}
+          <li>{{ ponto }}</li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+
+        {% if ofertas_relacionadas %}
+        <section class="ofertas-section" aria-label="Ofertas relacionadas para economizar">
+          <div class="section-head">
+            <h2 style="margin:0;font-size:1.1rem">Achadinhos para Economizar em Casa</h2>
+            <p class="section-sub">Seleção de afiliados</p>
+          </div>
+          <p class="ofertas-disclosure">Links de afiliados (Mercado Livre, Shopee e TikTok Shop).</p>
+          <div class="ofertas-grid">
+            {% for oferta in ofertas_relacionadas %}
+              {{ card_oferta(oferta, root_prefix, 'grade') }}
+            {% endfor %}
+          </div>
+        </section>
+        {% endif %}
+
+        {% if noticia.quem_tem_direito %}
+        <h2>Quem tem direito e o que observar</h2>
+        <p>{{ noticia.quem_tem_direito }}</p>
+        {% endif %}
+
+        <div class="cta-inline-tools">
+          <a href="{{ root_prefix }}index.html#calendario-nis">Consultar Calendário NIS</a>
+          <a href="{{ root_prefix }}index.html#calculadora">Simular Bolsa Família</a>
+          <a href="{{ root_prefix }}guias/como-atualizar-cadunico.html">Guia do CadÚnico</a>
+        </div>
+
+        <div class="source-box">
+          <strong>Fonte oficial / referência:</strong>
+          <a href="{{ noticia.fonte_url }}" target="_blank" rel="noopener noreferrer">{{ noticia.fonte_nome }}</a>.
+          <br>Confira sempre seus dados pessoais exclusivamente nos canais oficiais (Caixa Tem, Meu INSS, Gov.br ou CRAS).
+        </div>
+      </div>
+    </article>
+
+    <aside class="sidebar-sticky sidebar-box" aria-label="Notícias recentes e ofertas">
+      {% if outras_noticias %}
+      <div class="card">
+        <h2 style="margin:0 0 10px;font-size:1.05rem;color:var(--primary)">Outras Notícias</h2>
+        <ul style="margin:0;padding-left:18px;font-size:0.9rem;display:grid;gap:8px">
+          {% for item in outras_noticias %}
+          <li><a href="{{ item.slug }}.html">{{ item.titulo }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+
+      {% if ofertas_sidebar %}
+      <div class="card">
+        <h2 style="margin:0 0 8px;font-size:1.05rem;color:var(--primary)">Ofertas do Dia</h2>
+        <div class="sidebar-box">
+          {% for oferta in ofertas_sidebar %}
+            {{ card_oferta(oferta, root_prefix, 'compacta') }}
+          {% endfor %}
+        </div>
+      </div>
+      {% endif %}
+    </aside>
+  </div>
+</div>
+{% endblock %}

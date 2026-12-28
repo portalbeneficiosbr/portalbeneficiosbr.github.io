@@ -1,0 +1,45 @@
+{% macro card_oferta(oferta, root_prefix, variante='grade') %}
+{% if variante == 'compacta' %}
+<article class="oferta-compacta">
+  <img src="{{ root_prefix }}assets/ofertas/{{ oferta.id }}.webp"
+       alt="{{ oferta.titulo }}"
+       width="72" height="72" loading="lazy"
+       onerror="this.onerror=null;this.src='{{ root_prefix }}assets/placeholder-oferta.svg';">
+  <div>
+    <div class="oferta-plat">{{ oferta.plataforma }} • -{{ oferta.desconto_pct }}%</div>
+    <h3 class="oferta-title">{{ oferta.titulo }}</h3>
+    <div class="oferta-prices">
+      {% if oferta.preco_original_fmt %}<span class="price-old">{{ oferta.preco_original_fmt }}</span>{% endif %}
+      <span class="price-now">{{ oferta.preco_atual_fmt }}</span>
+    </div>
+    <a class="btn-afiliado {{ oferta.btn_class }}"
+       href="{{ oferta.link_afiliado }}"
+       target="_blank"
+       rel="sponsored noopener noreferrer">{{ oferta.cta_texto }}</a>
+  </div>
+</article>
+{% else %}
+<article class="oferta-card{% if variante == 'destaque' %} destaque{% endif %}">
+  <div class="oferta-img-wrap">
+    <span class="badge-desconto">-{{ oferta.desconto_pct }}% OFF</span>
+    {% if oferta.badge %}<span class="badge-destaque">{{ oferta.badge }}</span>{% endif %}
+    <img src="{{ root_prefix }}assets/ofertas/{{ oferta.id }}.webp"
+         alt="{{ oferta.titulo }}"
+         width="400" height="400" loading="lazy"
+         onerror="this.onerror=null;this.src='{{ root_prefix }}assets/placeholder-oferta.svg';">
+  </div>
+  <div class="oferta-body">
+    <div class="oferta-plat">{{ oferta.plataforma }}{% if oferta.avaliacao %} • ★ {{ "%.1f"|format(oferta.avaliacao) }}{% endif %}</div>
+    <h3 class="oferta-title">{{ oferta.titulo }}</h3>
+    <div class="oferta-prices">
+      {% if oferta.preco_original_fmt %}<span class="price-old">{{ oferta.preco_original_fmt }}</span>{% endif %}
+      <span class="price-now">{{ oferta.preco_atual_fmt }}</span>
+    </div>
+    <a class="btn-afiliado {{ oferta.btn_class }}"
+       href="{{ oferta.link_afiliado }}"
+       target="_blank"
+       rel="sponsored noopener noreferrer">{{ oferta.cta_texto }}</a>
+  </div>
+</article>
+{% endif %}
+{% endmacro %}

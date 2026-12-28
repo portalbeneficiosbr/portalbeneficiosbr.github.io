@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ meta_description }}">
+  <link rel="canonical" href="{{ canonical_url }}">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="{{ og_type | default('website') }}">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="{{ site_name }}">
+  <meta property="og:title" content="{{ page_title }}">
+  <meta property="og:description" content="{{ meta_description }}">
+  <meta property="og:url" content="{{ canonical_url }}">
+  <meta name="theme-color" content="#0F2942">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230F2942'/><text x='32' y='43' text-anchor='middle' font-size='32' font-family='sans-serif' font-weight='900' fill='%23059669'>B</text></svg>">
+  <link rel="stylesheet" href="{{ root_prefix }}assets/style.css">
+  {% block json_ld %}{% endblock %}
+</head>
+<body>
+  <div class="legal-bar" role="note">
+    Portal informativo independente. Não temos vínculo com o Governo Federal, Caixa Econômica Federal ou INSS.
+  </div>
+
+  <header class="site-header">
+    <div class="container header-wrap">
+      <div class="header-inner" style="width:100%">
+        <a class="brand" href="{{ root_prefix }}index.html">
+          <span class="brand-mark" aria-hidden="true">BR</span>
+          <span>{{ site_name }}</span>
+        </a>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">☰</button>
+      </div>
+      <nav id="main-nav" class="main-nav" aria-label="Navegação principal">
+        <a href="{{ root_prefix }}index.html">Início</a>
+        <a href="{{ root_prefix }}index.html#calendario-nis">Calendário NIS</a>
+        <a href="{{ root_prefix }}index.html#calculadora">Calculadora</a>
+        <a href="{{ root_prefix }}index.html#guias">Guias</a>
+        <a href="{{ root_prefix }}index.html#noticias">Notícias</a>
+        <a href="{{ root_prefix }}index.html#ofertas">Ofertas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>{{ site_name }}</h3>
+          <p>Informações atualizadas, ferramentas gratuitas e guias práticos sobre benefícios sociais e direitos trabalhistas no Brasil.</p>
+          <p><strong>Aviso Legal:</strong> Portal informativo independente. Não temos vínculo com o Governo Federal, Caixa Econômica Federal ou INSS.</p>
+        </div>
+        <div>
+          <h3>Guias Populares</h3>
+          <ul>
+            <li><a href="{{ root_prefix }}guias/bolsa-familia-regras-e-valores.html">Bolsa Família: Regras e Valores</a></li>
+            <li><a href="{{ root_prefix }}guias/como-atualizar-cadunico.html">Como Atualizar o CadÚnico</a></li>
+            <li><a href="{{ root_prefix }}guias/pe-de-meia-como-funciona.html">Pé-de-Meia: Como Funciona</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Institucional</h3>
+          <ul>
+            <li><a href="{{ root_prefix }}sobre.html">Sobre o Portal</a></li>
+            <li><a href="{{ root_prefix }}politica-de-privacidade.html">Política de Privacidade (LGPD)</a></li>
+            <li><a href="{{ root_prefix }}termos-de-uso.html">Termos de Uso</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-legal">
+        Transparência: este portal é gratuito e mantido por links de afiliados (Mercado Livre, Shopee e TikTok Shop). Ao comprar pelos nossos links, podemos receber uma pequena comissão sem custo extra para você.
+        <br>© {{ ano_atual }} {{ site_name }} — Última atualização: {{ atualizado_em }}.
+      </div>
+    </div>
+  </footer>
+
+  {% if oferta_mobile %}
+  <aside id="mobile-offer-bar" class="mobile-offer-bar" aria-label="Oferta do Dia">
+    <div class="mobile-offer-info">
+      <div class="mobile-offer-label">Oferta do Dia • {{ oferta_mobile.desconto_pct }}% OFF</div>
+      <div class="mobile-offer-name">{{ oferta_mobile.titulo }} — {{ oferta_mobile.preco_atual_fmt }}</div>
+    </div>
+    <a class="btn-afiliado {{ oferta_mobile.btn_class }}"
+       href="{{ oferta_mobile.link_afiliado }}"
+       target="_blank"
+       rel="sponsored noopener noreferrer">Ver Oferta</a>
+    <button id="mobile-offer-close" class="mobile-offer-close" type="button" aria-label="Fechar oferta">×</button>
+  </aside>
+  {% endif %}
+
+  <script src="{{ root_prefix }}assets/app.js" defer></script>
+</body>
+</html>

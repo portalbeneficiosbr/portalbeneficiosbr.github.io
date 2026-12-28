@@ -1,0 +1,121 @@
+{% extends "base.html" %}
+{% from "partials/oferta_card.html" import card_oferta %}
+
+{% block json_ld %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {% for item in guia.faq %}
+    {
+      "@type": "Question",
+      "name": {{ item.pergunta | tojson }},
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ item.resposta | tojson }}
+      }
+    }{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ]
+}
+</script>
+{% endblock %}
+
+{% block content %}
+<div class="container">
+  <nav class="breadcrumbs" aria-label="Navegação estrutural">
+    <a href="{{ root_prefix }}index.html">Início</a>
+    <span>/</span>
+    <a href="{{ root_prefix }}index.html#guias">Guias</a>
+    <span>/</span>
+    <span>{{ guia.titulo }}</span>
+  </nav>
+
+  <div class="main-layout">
+    <article class="card article-wrap">
+      <header class="article-header">
+        <span class="cat-pill">{{ guia.categoria }}</span>
+        <h1>{{ guia.titulo }}</h1>
+        <p class="section-sub">Guia informativo atualizado • {{ atualizado_em }}</p>
+      </header>
+
+      <div class="article-summary">
+        {{ guia.resumo }}
+      </div>
+
+      <div class="article-body">
+        {% for secao in guia.secoes %}
+        <h2>{{ secao.titulo }}</h2>
+        {% for p in secao.paragrafos %}
+        <p>{{ p }}</p>
+        {% endfor %}
+        {% if secao.itens %}
+        <ul>
+          {% for li in secao.itens %}
+          <li>{{ li }}</li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+        {% if secao.subsecoes %}
+          {% for sub in secao.subsecoes %}
+          <h3>{{ sub.titulo }}</h3>
+          <p>{{ sub.texto }}</p>
+          {% endfor %}
+        {% endif %}
+        {% endfor %}
+
+        <div class="cta-inline-tools">
+          <a href="{{ root_prefix }}index.html#calendario-nis">Consultar Calendário NIS</a>
+          <a href="{{ root_prefix }}index.html#calculadora">Usar Calculadora do Bolsa Família</a>
+        </div>
+
+        {% if ofertas_relacionadas %}
+        <section class="ofertas-section" aria-label="Ofertas de economia doméstica">
+          <div class="section-head">
+            <h2 style="margin:0;font-size:1.1rem">Achadinhos para Economizar em Casa</h2>
+            <p class="section-sub">Mercado Livre, Shopee e TikTok Shop</p>
+          </div>
+          <p class="ofertas-disclosure">Links de afiliados verificados para ajudar no orçamento familiar.</p>
+          <div class="ofertas-grid">
+            {% for oferta in ofertas_relacionadas %}
+              {{ card_oferta(oferta, root_prefix, 'grade') }}
+            {% endfor %}
+          </div>
+        </section>
+        {% endif %}
+
+        <h2>Perguntas Frequentes (FAQ)</h2>
+        {% for item in guia.faq %}
+        <details class="faq-item"{% if loop.first %} open{% endif %}>
+          <summary>{{ item.pergunta }}</summary>
+          <p>{{ item.resposta }}</p>
+        </details>
+        {% endfor %}
+      </div>
+    </article>
+
+    <aside class="sidebar-sticky sidebar-box">
+      <div class="card">
+        <h2 style="margin:0 0 10px;font-size:1.05rem;color:var(--primary)">Outros Guias</h2>
+        <ul style="margin:0;padding-left:18px;font-size:0.9rem;display:grid;gap:8px">
+          {% for g in guias %}
+          <li><a href="{{ g.slug }}.html">{{ g.titulo }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+
+      {% if ofertas_sidebar %}
+      <div class="card">
+        <h2 style="margin:0 0 8px;font-size:1.05rem;color:var(--primary)">Economize Hoje</h2>
+        <div class="sidebar-box">
+          {% for oferta in ofertas_sidebar %}
+            {{ card_oferta(oferta, root_prefix, 'compacta') }}
+          {% endfor %}
+        </div>
+      </div>
+      {% endif %}
+    </aside>
+  </div>
+</div>
+{% endblock %}
