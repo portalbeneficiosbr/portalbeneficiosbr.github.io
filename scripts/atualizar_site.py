@@ -276,23 +276,29 @@ def reescrever_com_gemini(itens: list[dict[str, Any]]) -> tuple[list[dict[str, A
     )
 
     client = genai.Client(api_key=api_key)
-    for tentativa in range(1, 4):
-        try:
-            resp = client.models.generate_content(
-                model="gemini-2.5-flash",
-                contents=prompt,
-                config=types.GenerateContentConfig(
-                    temperature=0.3,
-                    response_mime_type="application/json",
-                ),
-            )
-            dados = extrair_json_resposta(resp.text or "")
-            if isinstance(dados, dict) and isinstance(dados.get("noticias"), list):
-                return dados["noticias"], str(dados.get("resumo_do_dia") or "").strip() or None
-        except Exception as exc:
-            print(f"[AVISO] Tentativa {tentativa} da Gemini API falhou: {exc}")
-            if tentativa < 3:
-                time.sleep(2 ** tentativa)
+    modelos_candidatos = ["gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-2.5-flash"]
+    for modelo in modelos_candidatos:
+        for tentativa in range(1, 3):
+            try:
+                resp = client.models.generate_content(
+                    model=modelo,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        temperature=0.3,
+                        response_mime_type="application/json",
+                    ),
+                )
+                dados = extrair_json_resposta(resp.text or "")
+                if isinstance(dados, dict) and isinstance(dados.get("noticias"), list):
+                    print(f"[OK] Reescrita concluida com modelo {modelo}.")
+                    return dados["noticias"], str(dados.get("resumo_do_dia") or "").strip() or None
+            except Exception as exc:
+                msg = str(exc)
+                print(f"[AVISO] Modelo {modelo} tentativa {tentativa} falhou: {msg[:180]}")
+                if "404" in msg or "NOT_FOUND" in msg:
+                    break
+                if tentativa < 2:
+                    time.sleep(2 ** tentativa)
     return None, None
 
 

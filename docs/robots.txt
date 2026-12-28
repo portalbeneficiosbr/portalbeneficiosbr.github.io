@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://viniciussilvamonteiro-cloud.github.io/portal-beneficios-br/sitemap.xml
+Sitemap: https://portalbeneficiosbr.github.io/sitemap.xml
