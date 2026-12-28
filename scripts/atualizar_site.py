@@ -56,15 +56,15 @@ MAX_NOVAS_POR_EXECUCAO = 8
 HORAS_JANELA_RSS = 48
 
 TERMOS_RELEVANCIA = [
-    ("Bolsa Família", ["bolsa família", "bolsa familia", "auxílio brasil"]),
+    ("Bolsa Família", ["bolsa família", "bolsa familia", "auxílio brasil", "benefício único"]),
     ("CadÚnico", ["cadúnico", "cadunico", "cadastro único", "cadastro unico", "cras"]),
     ("Pé-de-Meia", ["pé-de-meia", "pe-de-meia", "pe de meia", "pé de meia"]),
-    ("BPC/LOAS", ["bpc", "loas", "benefício de prestação continuada"]),
-    ("Auxílio Gás", ["auxílio gás", "auxilio gas", "vale-gás", "vale gas"]),
-    ("Tarifa Social", ["tarifa social", "conta de luz", "energia elétrica"]),
+    ("BPC/LOAS", ["bpc", "loas", "benefício de prestação continuada", "benefícios assistenciais", "beneficio assistencial"]),
+    ("Auxílio Gás", ["auxílio gás", "auxilio gas", "vale-gás", "vale gas", "gás do povo", "gas do povo"]),
+    ("Tarifa Social", ["tarifa social", "desconto na conta de luz", "energia elétrica baixa renda"]),
     ("PIS/PASEP", ["pis/pasep", "pis pasep", "abono salarial"]),
     ("FGTS", ["fgts", "saque-aniversário", "saque aniversario"]),
-    ("INSS", ["inss", "aposentadoria", "meu inss", "salário mínimo", "salario minimo"]),
+    ("INSS", ["inss", "aposentadoria", "meu inss", "salário mínimo", "salario minimo", "seguro-desemprego", "previdência social"]),
 ]
 
 GOOGLE_NEWS_QUERIES = [
@@ -188,10 +188,8 @@ def coletar_noticias_rss() -> list[dict[str, Any]]:
                             fonte_nome = t_dir.strip()
 
             categoria = classificar_categoria(f"{titulo_limpo} {resumo_bruto}")
-            if exige_filtro_relevancia and not categoria:
-                continue
             if not categoria:
-                categoria = "Benefícios Sociais"
+                continue
 
             pub_dt = parse_data_rss(entry)
             if pub_dt < limite:
