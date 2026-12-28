@@ -53,14 +53,40 @@ DIAS_BLOQUEIO_REPETICAO = 15
 LIMITE_AUMENTO_PRECO = 1.20
 
 
+def detectar_chrome_exe() -> str | None:
+    candidatos = [
+        Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe"),
+        Path(r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe"),
+    ]
+    for c in candidatos:
+        if c.exists():
+            return str(c)
+    return None
+
+
 def abrir_modo_login() -> None:
-    """Abre Chromium visivel usando ./browser_profile para o usuario autenticar nas 3 plataformas."""
+    """Abre o Google Chrome real (ou Chromium) usando ./browser_profile para login seguro."""
     BROWSER_PROFILE_DIR.mkdir(parents=True, exist_ok=True)
     adapters = [MercadoLivreAdapter(), ShopeeAdapter(), TikTokShopAdapter()]
-    print("[LOGIN] Abrindo Chromium com perfil persistente em:", BROWSER_PROFILE_DIR)
-    print("[LOGIN] Faça login no Mercado Livre, Shopee e TikTok Shop nas abas abertas.")
-    print("[LOGIN] Quando terminar, feche a janela do navegador ou pressione ENTER aqui.")
+    urls = [a.login_url for a in adapters]
 
+    chrome_exe = detectar_chrome_exe()
+    if chrome_exe:
+        print("[LOGIN] Abrindo Google Chrome oficial com perfil persistente em:", BROWSER_PROFILE_DIR)
+        print("[LOGIN] Faça login/cadastro nas 3 abas e feche o Chrome quando concluir.")
+        cmd = [
+            chrome_exe,
+            f"--user-data-dir={BROWSER_PROFILE_DIR}",
+            "--no-first-run",
+            "--no-default-browser-check",
+            *urls,
+        ]
+        proc = subprocess.Popen(cmd)
+        proc.wait()
+        print("[OK] Sessões salvas em browser_profile/.")
+        return
+
+    print("[LOGIN] Abrindo Chromium com perfil persistente em:", BROWSER_PROFILE_DIR)
     with sync_playwright() as p:
         ctx = p.chromium.launch_persistent_context(
             user_data_dir=str(BROWSER_PROFILE_DIR),
@@ -69,13 +95,13 @@ def abrir_modo_login() -> None:
             locale="pt-BR",
             timezone_id="America/Sao_Paulo",
         )
-        for idx, adapter in enumerate(adapters):
+        for idx, url in enumerate(urls):
             page = ctx.pages[0] if idx == 0 and ctx.pages else ctx.new_page()
             try:
-                page.goto(adapter.login_url, wait_until="domcontentloaded", timeout=30000)
+                page.goto(url, wait_until="domcontentloaded", timeout=30000)
             except Exception as exc:
-                print(f"[AVISO] Não foi possível abrir {adapter.login_url}: {exc}")
-        print("[LOGIN] Navegador aberto! Conclua os logins/cadastros e feche a janela do Chromium ao terminar.")
+                print(f"[AVISO] Não foi possível abrir {url}: {exc}")
+        print("[LOGIN] Navegador aberto! Conclua os logins/cadastros e feche a janela ao terminar.")
         try:
             while len(ctx.pages) > 0:
                 ctx.pages[0].wait_for_timeout(1000)
@@ -288,14 +314,18 @@ def executar_curadoria(sem_push: bool = False) -> None:
     }
 
     BROWSER_PROFILE_DIR.mkdir(parents=True, exist_ok=True)
+    chrome_disponivel = detectar_chrome_exe() is not None
     with sync_playwright() as p:
-        ctx = p.chromium.launch_persistent_context(
-            user_data_dir=str(BROWSER_PROFILE_DIR),
-            headless=True,
-            viewport={"width": 1366, "height": 768},
-            locale="pt-BR",
-            timezone_id="America/Sao_Paulo",
-        )
+        launch_kwargs: dict[str, Any] = {
+            "user_data_dir": str(BROWSER_PROFILE_DIR),
+            "headless": True,
+            "viewport": {"width": 1366, "height": 768},
+            "locale": "pt-BR",
+            "timezone_id": "America/Sao_Paulo",
+        }
+        if chrome_disponivel:
+            launch_kwargs["channel"] = "chrome"
+        ctx = p.chromium.launch_persistent_context(**launch_kwargs)
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
 
         # 1. Auditoria e rotacao das ofertas ativas
