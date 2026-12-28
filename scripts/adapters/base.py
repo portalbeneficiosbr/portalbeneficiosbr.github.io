@@ -154,13 +154,20 @@ class BasePlatformAdapter:
         try:
             resp = page.goto(url, wait_until="domcontentloaded", timeout=25000)
             delay_humano(1.2, 2.5)
-            if resp and resp.status >= 400:
+            if resp and resp.status in (404, 410):
                 return ResultadoAuditoria(disponivel=False, motivo=f"HTTP {resp.status}")
+            if resp and resp.status in (401, 403, 429, 503):
+                raise PlataformaBloqueadaError(f"{self.plataforma}: bloqueio temporário/anti-bot (HTTP {resp.status})")
             bloqueio = detectar_bloqueio_ou_login(page)
             if bloqueio:
                 raise PlataformaBloqueadaError(bloqueio)
             corpo = (page.inner_text("body") or "")[:3000].lower()
-            for indisponivel in ("anúncio pausado", "produto esgotado", "indisponível", "não encontrado", "página não existe"):
+            for indisponivel in (
+                "anúncio pausado",
+                "anúncio finalizado",
+                "este produto está esgotado",
+                "parece que esta página não existe",
+            ):
                 if indisponivel in corpo:
                     return ResultadoAuditoria(disponivel=False, motivo=f"Texto '{indisponivel}' detectado")
             preco = self._extrair_preco_pagina(page)

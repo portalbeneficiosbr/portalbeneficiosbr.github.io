@@ -445,7 +445,14 @@ def executar_curadoria(sem_push: bool = False) -> None:
 
         ctx.close()
 
-    # Limita historico recente (ultimos 90 dias) e remove .webp orfas
+    # Limita historico recente e protege vitrine para nunca ficar zerada por bloqueio transitorio
+    if not any(o.get("ativo", False) for o in ofertas) and ofertas:
+        avisos.append("[PROTEÇÃO] Nenhuma nova oferta obtida nesta execução; preservando ofertas anteriores para não zerar a vitrine.")
+        for o in ofertas[:MAX_ATIVAS]:
+            o["ativo"] = True
+            o.pop("desativado_em", None)
+            o.pop("motivo_desativacao", None)
+
     removidas = limpar_imagens_orfas(ofertas)
     if removidas:
         avisos.append(f"Removidas {removidas} imagem(ns) .webp antiga(s) fora de uso.")
