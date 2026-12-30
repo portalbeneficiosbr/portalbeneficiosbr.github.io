@@ -1,8 +1,176 @@
 {
-  "atualizado_em": "29/12/2026 às 07:40 (Brasília)",
-  "atualizado_iso": "2026-12-29T07:40:05.542426-03:00",
-  "resumo_do_dia": "Principais destaques de hoje em benefícios sociais e direitos trabalhistas: BPC sobe para R$ 1.743 e Bolsa Família muda calendário de pagamento em 2027; Bolsa Família 2027 terá novo calendário de pagamento; entenda; INSS concede mais de 1 milhão de benefícios do BPC-Loas em 2026 e tempo médio de espera cai para 32 dias, diz . Use abaixo o Calendário NIS e a Calculadora do Bolsa Família para planejar seus recebimentos.",
+  "atualizado_em": "30/12/2026 às 07:35 (Brasília)",
+  "atualizado_iso": "2026-12-30T07:35:32.362879-03:00",
+  "resumo_do_dia": "Principais destaques de hoje em benefícios sociais e direitos trabalhistas: Abono salarial: prazo para saque termina nesta quarta-feira; CadÚnico: limite de renda para baixa renda sobe para R$ 871,50 por pessoa em 2027; Bolsa Família terá novo calendário de pagamentos em 2027; veja as datas. Use abaixo o Calendário NIS e a Calculadora do Bolsa Família para planejar seus recebimentos.",
   "noticias": [
+    {
+      "slug": "abono-salarial-prazo-para-saque-termina-nesta-quarta-feira",
+      "categoria": "PIS/PASEP",
+      "titulo": "Abono salarial: prazo para saque termina nesta quarta-feira",
+      "titulo_original": "Abono salarial: prazo para saque termina nesta quarta-feira",
+      "resumo": "Os trabalhadores com direito ao abono salarial 2026, referente ao ano-base 2024, têm até esta quarta-feira (30) para sacar o benefício. Segundo a Caixa Econômica Federal , ainda existem aproximad...",
+      "paragrafos": [
+        "Uma nova atualização sobre PIS/PASEP foi divulgada por Agência Brasil (EBC) em 30/12/2026 às 07:27. Os trabalhadores com direito ao abono salarial 2026, referente ao ano-base 2024, têm até esta quarta-feira (30) para sacar o benefício. Segundo a Caixa Econômica Federal , ainda existem aproximadamente R$ 63 milhões disponíveis, distribuídos em cerca de 66 mil parcelas que não foram retiradas por 64 mil beneficiários. Após o encerramento do prazo, os valores não sacados serão devolvidos ao Fundo de Amparo ao Trabalhador (FAT) . Por isso, quem ainda não recebeu o dinheiro deve consultar a disponibilidade do pagamento e verificar as formas de retirada. Notícias relacionadas: MTE: 240 mil pessoas",
+        "Para cidadãos que dependem de programas sociais ou direitos trabalhistas, acompanhar os comunicados oficiais evita perda de prazos, bloqueios cadastrais e desinformação.",
+        "Antes de tomar qualquer providência ou fornecer dados pessoais, confirme sua situação individual diretamente nos canais oficiais correspondentes, como Caixa Tem, aplicativo Bolsa Família, Meu INSS, Carteira de Trabalho Digital ou CRAS do seu município."
+      ],
+      "o_que_muda": [
+        "Tema em destaque: PIS/PASEP (referência: Agência Brasil (EBC)).",
+        "Consulte sempre o calendário oficial e o extrato atualizado pelo aplicativo oficial do benefício.",
+        "Mantenha o CPF regular e o Cadastro Único (CadÚnico) atualizado a cada 24 meses ou sempre que houver mudança na família."
+      ],
+      "quem_tem_direito": "Os critérios específicos ligados a PIS/PASEP seguem as normas oficiais divulgadas na matéria original de Agência Brasil (EBC). Verifique no link da fonte oficial ao final desta página se a atualização se aplica ao seu perfil.",
+      "fonte_nome": "Agência Brasil (EBC)",
+      "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira",
+      "data_iso": "2026-12-30T07:27:00-03:00",
+      "data_br": "30/12/2026 às 07:27",
+      "atualizado_iso": "2026-12-30T07:35:32.362879-03:00",
+      "reescrito_ia": false
+    },
+    {
+      "slug": "cadunico-limite-de-renda-para-baixa-renda-sobe-para-r-87150-por-pessoa-em-2027",
+      "categoria": "CadÚnico",
+      "titulo": "CadÚnico: limite de renda para baixa renda sobe para R$ 871,50 por pessoa em 2027",
+      "titulo_original": "CadÚnico: limite de renda para baixa renda sobe para R$ 871,50 por pessoa em 2027",
+      "resumo": "Atualização publicada por TopElegance sobre CadÚnico. Confira os detalhes completos na fonte oficial e verifique sua situação pelos aplicativos governamentais",
+      "paragrafos": [
+        "Uma nova atualização sobre CadÚnico foi divulgada por TopElegance em 29/12/2026 às 21:07. Atualização publicada por TopElegance sobre CadÚnico. Confira os detalhes completos na fonte oficial e verifique sua situação pelos aplicativos governamentais.",
+        "Para cidadãos que dependem de programas sociais ou direitos trabalhistas, acompanhar os comunicados oficiais evita perda de prazos, bloqueios cadastrais e desinformação.",
+        "Antes de tomar qualquer providência ou fornecer dados pessoais, confirme sua situação individual diretamente nos canais oficiais correspondentes, como Caixa Tem, aplicativo Bolsa Família, Meu INSS, Carteira de Trabalho Digital ou CRAS do seu município."
+      ],
+      "o_que_muda": [
+        "Tema em destaque: CadÚnico (referência: TopElegance).",
+        "Consulte sempre o calendário oficial e o extrato atualizado pelo aplicativo oficial do benefício.",
+        "Mantenha o CPF regular e o Cadastro Único (CadÚnico) atualizado a cada 24 meses ou sempre que houver mudança na família."
+      ],
+      "quem_tem_direito": "Os critérios específicos ligados a CadÚnico seguem as normas oficiais divulgadas na matéria original de TopElegance. Verifique no link da fonte oficial ao final desta página se a atualização se aplica ao seu perfil.",
+      "fonte_nome": "TopElegance",
+      "fonte_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0E1akxuR3gweUFJU1V2N0JLc2dGQ0VWWWlsS1hvYXhkYmtIX2I4ZUkzV0RuSnlaaks5R2NhT1gtclVfSjNlQ1FLREZDbUlMTFdobk9jMjNOY0tBN01sajlWXy1CQnVDYWZyaTFMN05SMEtKUlJYdGVJaEh6bmdxNXpWdG1SVG4zWTJzSmgxNGV1SHNvd25JRHFoaWxlQlJ4ZkJhUWV0LWVEUzlBSzJwamJMN0I3OWFtZHJv?oc=5",
+      "data_iso": "2026-12-29T21:07:00-03:00",
+      "data_br": "29/12/2026 às 21:07",
+      "atualizado_iso": "2026-12-30T07:35:32.362879-03:00",
+      "reescrito_ia": false
+    },
+    {
+      "slug": "bolsa-familia-tera-novo-calendario-de-pagamentos-em-2027-veja-as-datas",
+      "categoria": "Bolsa Família",
+      "titulo": "Bolsa Família terá novo calendário de pagamentos em 2027; veja as datas",
+      "titulo_original": "Bolsa Família terá novo calendário de pagamentos em 2027; veja as datas",
+      "resumo": "Atualização publicada por Belém.com.br sobre Bolsa Família. Confira os detalhes completos na fonte oficial e verifique sua situação pelos aplicativos governamentais",
+      "paragrafos": [
+        "Uma nova atualização sobre Bolsa Família foi divulgada por Belém.com.br em 29/12/2026 às 16:00. Atualização publicada por Belém.com.br sobre Bolsa Família. Confira os detalhes completos na fonte oficial e verifique sua situação pelos aplicativos governamentais.",
+        "Para cidadãos que dependem de programas sociais ou direitos trabalhistas, acompanhar os comunicados oficiais evita perda de prazos, bloqueios cadastrais e desinformação.",
+        "Antes de tomar qualquer providência ou fornecer dados pessoais, confirme sua situação individual diretamente nos canais oficiais correspondentes, como Caixa Tem, aplicativo Bolsa Família, Meu INSS, Carteira de Trabalho Digital ou CRAS do seu município."
+      ],
+      "o_que_muda": [
+        "Tema em destaque: Bolsa Família (referência: Belém.com.br).",
+        "Consulte sempre o calendário oficial e o extrato atualizado pelo aplicativo oficial do benefício.",
+        "Mantenha o CPF regular e o Cadastro Único (CadÚnico) atualizado a cada 24 meses ou sempre que houver mudança na família."
+      ],
+      "quem_tem_direito": "Os critérios específicos ligados a Bolsa Família seguem as normas oficiais divulgadas na matéria original de Belém.com.br. Verifique no link da fonte oficial ao final desta página se a atualização se aplica ao seu perfil.",
+      "fonte_nome": "Belém.com.br",
+      "fonte_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU3ljOE8tcHpNVG54M1JveW5BZlh3TkRhMU95M0lqM29mYXR6R21zcHYwaGJvSklZRUgwY0V4MTR3Vmw5MXlOQ0QxbmdmYmNFMmwybXhxZm1RZzk4a2FHTHZuVzRPX2pKYmRRcXlieUJkbWxTX21HSnVyT0lkTmJlSFNISGZ6X1F2VmowZQ?oc=5",
+      "data_iso": "2026-12-29T16:00:38-03:00",
+      "data_br": "29/12/2026 às 16:00",
+      "atualizado_iso": "2026-12-30T07:35:32.362879-03:00",
+      "reescrito_ia": false
+    },
+    {
+      "slug": "deficit-do-governo-central-cai-55-em-novembro",
+      "categoria": "PIS/PASEP",
+      "titulo": "Déficit do Governo Central cai 55% em novembro",
+      "titulo_original": "Déficit do Governo Central cai 55% em novembro",
+      "resumo": "O Governo Central, formado pelo Tesouro Nacional, Previdência Social e Banco Central, registrou déficit primário de R$ 9,1 bilhões em novembro de 2026. O resultado representa queda de 55% em rela...",
+      "paragrafos": [
+        "Uma nova atualização sobre PIS/PASEP foi divulgada por Agência Brasil (EBC) em 29/12/2026 às 16:00. O Governo Central, formado pelo Tesouro Nacional, Previdência Social e Banco Central, registrou déficit primário de R$ 9,1 bilhões em novembro de 2026. O resultado representa queda de 55% em relação ao mesmo mês de 2025, quando o déficit foi de R$ 20,1 bilhões. Os números foram divulgados nesta terça-feira (29) pelo Tesouro Nacional. Notícias relacionadas: IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%. Desemprego cai para 5%, menor taxa desde 2012. O resultado ficou melhor que a mediana das expectativas reunidas pelo Prisma Fiscal, do Ministério da Fazenda, que apontava défici",
+        "Para cidadãos que dependem de programas sociais ou direitos trabalhistas, acompanhar os comunicados oficiais evita perda de prazos, bloqueios cadastrais e desinformação.",
+        "Antes de tomar qualquer providência ou fornecer dados pessoais, confirme sua situação individual diretamente nos canais oficiais correspondentes, como Caixa Tem, aplicativo Bolsa Família, Meu INSS, Carteira de Trabalho Digital ou CRAS do seu município."
+      ],
+      "o_que_muda": [
+        "Tema em destaque: PIS/PASEP (referência: Agência Brasil (EBC)).",
+        "Consulte sempre o calendário oficial e o extrato atualizado pelo aplicativo oficial do benefício.",
+        "Mantenha o CPF regular e o Cadastro Único (CadÚnico) atualizado a cada 24 meses ou sempre que houver mudança na família."
+      ],
+      "quem_tem_direito": "Os critérios específicos ligados a PIS/PASEP seguem as normas oficiais divulgadas na matéria original de Agência Brasil (EBC). Verifique no link da fonte oficial ao final desta página se a atualização se aplica ao seu perfil.",
+      "fonte_nome": "Agência Brasil (EBC)",
+      "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
+      "data_iso": "2026-12-29T16:00:00-03:00",
+      "data_br": "29/12/2026 às 16:00",
+      "atualizado_iso": "2026-12-30T07:35:32.362879-03:00",
+      "reescrito_ia": false
+    },
+    {
+      "slug": "lei-15600-renda-de-safra-nao-conta-no-bolsa-familia-veja-quem-tem-direito",
+      "categoria": "Bolsa Família",
+      "titulo": "Lei 15.600: renda de safra não conta no Bolsa Família; veja quem tem direito",
+      "titulo_original": "Lei 15.600: renda de safra não conta no Bolsa Família; veja quem tem direito",
+      "resumo": "Atualização publicada por Espaço do Povo sobre Bolsa Família. Confira os detalhes completos na fonte oficial e verifique sua situação pelos aplicativos governamentais",
+      "paragrafos": [
+        "Uma nova atualização sobre Bolsa Família foi divulgada por Espaço do Povo em 29/12/2026 às 15:56. Atualização publicada por Espaço do Povo sobre Bolsa Família. Confira os detalhes completos na fonte oficial e verifique sua situação pelos aplicativos governamentais.",
+        "Para cidadãos que dependem de programas sociais ou direitos trabalhistas, acompanhar os comunicados oficiais evita perda de prazos, bloqueios cadastrais e desinformação.",
+        "Antes de tomar qualquer providência ou fornecer dados pessoais, confirme sua situação individual diretamente nos canais oficiais correspondentes, como Caixa Tem, aplicativo Bolsa Família, Meu INSS, Carteira de Trabalho Digital ou CRAS do seu município."
+      ],
+      "o_que_muda": [
+        "Tema em destaque: Bolsa Família (referência: Espaço do Povo).",
+        "Consulte sempre o calendário oficial e o extrato atualizado pelo aplicativo oficial do benefício.",
+        "Mantenha o CPF regular e o Cadastro Único (CadÚnico) atualizado a cada 24 meses ou sempre que houver mudança na família."
+      ],
+      "quem_tem_direito": "Os critérios específicos ligados a Bolsa Família seguem as normas oficiais divulgadas na matéria original de Espaço do Povo. Verifique no link da fonte oficial ao final desta página se a atualização se aplica ao seu perfil.",
+      "fonte_nome": "Espaço do Povo",
+      "fonte_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iS21oN3lmQ1ZHZ2ozOXpEZ3Ytd1RlOENBdl9MR3FXS1VnMDhzRnNLWTdEa0pqWFVZTFhYRUYwal9NUzY1WmpOZHNJdENfMERSTlFzRnFQWmNtckE5Umg3Q3lEWHBOeVN4ZUllT25n?oc=5",
+      "data_iso": "2026-12-29T15:56:03-03:00",
+      "data_br": "29/12/2026 às 15:56",
+      "atualizado_iso": "2026-12-30T07:35:32.362879-03:00",
+      "reescrito_ia": false
+    },
+    {
+      "slug": "mec-fortalece-rede-nacional-do-pe-de-meia-no-combate-a-evasao-escolar-ministerio",
+      "categoria": "Pé-de-Meia",
+      "titulo": "MEC fortalece Rede Nacional do Pé-de-Meia no combate à evasão escolar — Ministério da Educação",
+      "titulo_original": "MEC fortalece Rede Nacional do Pé-de-Meia no combate à evasão escolar — Ministério da Educação",
+      "resumo": "Atualização publicada por Governo Federal sobre Pé-de-Meia. Confira os detalhes completos na fonte oficial e verifique sua situação pelos aplicativos governamentais",
+      "paragrafos": [
+        "Uma nova atualização sobre Pé-de-Meia foi divulgada por Governo Federal em 29/12/2026 às 13:34. Atualização publicada por Governo Federal sobre Pé-de-Meia. Confira os detalhes completos na fonte oficial e verifique sua situação pelos aplicativos governamentais.",
+        "Para cidadãos que dependem de programas sociais ou direitos trabalhistas, acompanhar os comunicados oficiais evita perda de prazos, bloqueios cadastrais e desinformação.",
+        "Antes de tomar qualquer providência ou fornecer dados pessoais, confirme sua situação individual diretamente nos canais oficiais correspondentes, como Caixa Tem, aplicativo Bolsa Família, Meu INSS, Carteira de Trabalho Digital ou CRAS do seu município."
+      ],
+      "o_que_muda": [
+        "Tema em destaque: Pé-de-Meia (referência: Governo Federal).",
+        "Consulte sempre o calendário oficial e o extrato atualizado pelo aplicativo oficial do benefício.",
+        "Mantenha o CPF regular e o Cadastro Único (CadÚnico) atualizado a cada 24 meses ou sempre que houver mudança na família."
+      ],
+      "quem_tem_direito": "Os critérios específicos ligados a Pé-de-Meia seguem as normas oficiais divulgadas na matéria original de Governo Federal. Verifique no link da fonte oficial ao final desta página se a atualização se aplica ao seu perfil.",
+      "fonte_nome": "Governo Federal",
+      "fonte_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaE1peW93MlpQMzhiOFlhUkROdldFbGx4d0tHTGlIRDBBNzFRRmNlajl3OFFiWGcxTEhEcEcxU2xldHBDV2w4bFlmX0JFT01ZVm5CdWlYVnJ4c3pDLXFRZzNBckVSV1piNVZPakkxM3dlV040cVdUY0pQMXdCM1dIMmdsSUE0eHZzWnpScEVMb1FYajVVX19YTkZsSF91M0djTDMxcjJ3UUhrQTJlazlkeTNJZnBQODRFN2tXMFVpMmJkaERjOEZ6SVJR?oc=5",
+      "data_iso": "2026-12-29T13:34:00-03:00",
+      "data_br": "29/12/2026 às 13:34",
+      "atualizado_iso": "2026-12-30T07:35:32.362879-03:00",
+      "reescrito_ia": false
+    },
+    {
+      "slug": "bolsa-familia-tera-novo-calendario-de-pagamentos-em-2027-entenda",
+      "categoria": "Bolsa Família",
+      "titulo": "Bolsa Família terá novo calendário de pagamentos em 2027; entenda",
+      "titulo_original": "Bolsa Família terá novo calendário de pagamentos em 2027; entenda",
+      "resumo": "Atualização publicada por Brasil 247 sobre Bolsa Família. Confira os detalhes completos na fonte oficial e verifique sua situação pelos aplicativos governamentais",
+      "paragrafos": [
+        "Uma nova atualização sobre Bolsa Família foi divulgada por Brasil 247 em 29/12/2026 às 09:45. Atualização publicada por Brasil 247 sobre Bolsa Família. Confira os detalhes completos na fonte oficial e verifique sua situação pelos aplicativos governamentais.",
+        "Para cidadãos que dependem de programas sociais ou direitos trabalhistas, acompanhar os comunicados oficiais evita perda de prazos, bloqueios cadastrais e desinformação.",
+        "Antes de tomar qualquer providência ou fornecer dados pessoais, confirme sua situação individual diretamente nos canais oficiais correspondentes, como Caixa Tem, aplicativo Bolsa Família, Meu INSS, Carteira de Trabalho Digital ou CRAS do seu município."
+      ],
+      "o_que_muda": [
+        "Tema em destaque: Bolsa Família (referência: Brasil 247).",
+        "Consulte sempre o calendário oficial e o extrato atualizado pelo aplicativo oficial do benefício.",
+        "Mantenha o CPF regular e o Cadastro Único (CadÚnico) atualizado a cada 24 meses ou sempre que houver mudança na família."
+      ],
+      "quem_tem_direito": "Os critérios específicos ligados a Bolsa Família seguem as normas oficiais divulgadas na matéria original de Brasil 247. Verifique no link da fonte oficial ao final desta página se a atualização se aplica ao seu perfil.",
+      "fonte_nome": "Brasil 247",
+      "fonte_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTG1hZVpLYVdPLWk5NVVCa01sR3A5MHFZZHF0c0FoVkk1allhbDdmU3d4cDNOYTVEVWY3alo5dnFZM1ppMUxNYVBlUGc5ZUxPZ2VfTVRfdk1XN3RpN3c1RHRGblFMTnRxUVRPY2d0MmN6LTBfZUQ1S2NWTTZhQWNtQndiMjIxQlVxbDdxNXROWkVMYkpBRDZybF9zTDA3TjFIV1E?oc=5",
+      "data_iso": "2026-12-29T09:45:51-03:00",
+      "data_br": "29/12/2026 às 09:45",
+      "atualizado_iso": "2026-12-30T07:35:32.362879-03:00",
+      "reescrito_ia": false
+    },
     {
       "slug": "bpc-sobe-para-r-1743-e-bolsa-familia-muda-calendario-de-pagamento-em-2027",
       "categoria": "Bolsa Família",
@@ -193,6 +361,30 @@
       "data_iso": "2026-12-28T12:30:00-03:00",
       "data_br": "28/12/2026 às 12:30",
       "atualizado_iso": "2026-12-29T07:40:05.542426-03:00",
+      "reescrito_ia": false
+    },
+    {
+      "slug": "bolsa-familia-muda-calendario-em-2027-e-tera-pagamentos-em-apenas-quatro-dias-po",
+      "categoria": "Bolsa Família",
+      "titulo": "Bolsa Família muda calendário em 2027 e terá pagamentos em apenas quatro dias por mês; veja quando você recebe",
+      "titulo_original": "Bolsa Família muda calendário em 2027 e terá pagamentos em apenas quatro dias por mês; veja quando você recebe",
+      "resumo": "Atualização publicada por Portal Diário do RN sobre Bolsa Família. Confira os detalhes completos na fonte oficial e verifique sua situação pelos aplicativos governamentais",
+      "paragrafos": [
+        "Uma nova atualização sobre Bolsa Família foi divulgada por Portal Diário do RN em 28/12/2026 às 12:02. Atualização publicada por Portal Diário do RN sobre Bolsa Família. Confira os detalhes completos na fonte oficial e verifique sua situação pelos aplicativos governamentais.",
+        "Para cidadãos que dependem de programas sociais ou direitos trabalhistas, acompanhar os comunicados oficiais evita perda de prazos, bloqueios cadastrais e desinformação.",
+        "Antes de tomar qualquer providência ou fornecer dados pessoais, confirme sua situação individual diretamente nos canais oficiais correspondentes, como Caixa Tem, aplicativo Bolsa Família, Meu INSS, Carteira de Trabalho Digital ou CRAS do seu município."
+      ],
+      "o_que_muda": [
+        "Tema em destaque: Bolsa Família (referência: Portal Diário do RN).",
+        "Consulte sempre o calendário oficial e o extrato atualizado pelo aplicativo oficial do benefício.",
+        "Mantenha o CPF regular e o Cadastro Único (CadÚnico) atualizado a cada 24 meses ou sempre que houver mudança na família."
+      ],
+      "quem_tem_direito": "Os critérios específicos ligados a Bolsa Família seguem as normas oficiais divulgadas na matéria original de Portal Diário do RN. Verifique no link da fonte oficial ao final desta página se a atualização se aplica ao seu perfil.",
+      "fonte_nome": "Portal Diário do RN",
+      "fonte_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEQ3RkloaUU5RVExUjRsSlA0VXhEc0hEU2M0amVUS3ZmUzV0S2FURjVJb1hPdUdweU90VmozQ1h6anVhSW1TM0ZXbVc0dGRnRVJ5SkF3dTdiRW93b3VVbEU1ZUNWN0Nfd3JsbTNib21sQVREanZFQmJMbGR1d205SUNoN0NYaF9kc3FINDVfcDJidmpxdWxZeW9UZU1Gbm1Wc3NoN0F6MWFzRkFhQnFYcUFqQnY2ZWlBZzFsck9CbE4xaDVzMVVJdEFYOHN2b3BmLXc?oc=5",
+      "data_iso": "2026-12-28T12:02:18-03:00",
+      "data_br": "28/12/2026 às 12:02",
+      "atualizado_iso": "2026-12-30T07:35:32.362879-03:00",
       "reescrito_ia": false
     },
     {
