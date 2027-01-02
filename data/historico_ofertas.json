@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "id": "ml-borrifador-azeite-2em1",
+    "plataforma": "Mercado Livre",
+    "titulo": "Borrifador e Dosador de Azeite 2 em 1 Vidro 470mL",
+    "desativado_em": "2027-01-02T09:42:44.424654-03:00",
+    "motivo": "No ar há mais de 3 dias (rotação)"
+  },
+  {
+    "id": "ml-kit-5-prateleiras-banheiro",
+    "plataforma": "Mercado Livre",
+    "titulo": "Kit 5 Prateleiras de Banheiro Suporte Porta Shampoo",
+    "desativado_em": "2027-01-02T09:42:44.424654-03:00",
+    "motivo": "No ar há mais de 3 dias (rotação)"
+  },
+  {
+    "id": "ml-rolo-adesivo-marmore",
+    "plataforma": "Mercado Livre",
+    "titulo": "Rolo Placas Adesivas Mármore Branco 60x300cm",
+    "desativado_em": "2027-01-02T09:42:44.424654-03:00",
+    "motivo": "No ar há mais de 3 dias (rotação)"
+  },
+  {
+    "id": "ml-cobre-leito-queen-rose",
+    "plataforma": "Mercado Livre",
+    "titulo": "Cobre Leito Matelado Queen Laura Enxovais Rosê",
+    "desativado_em": "2027-01-02T09:42:44.424654-03:00",
+    "motivo": "No ar há mais de 3 dias (rotação)"
+  },
+  {
+    "id": "ml-difusor-umidificador-500ml",
+    "plataforma": "Mercado Livre",
+    "titulo": "Difusor Aromatizador Umidificador 500mL + Essência",
+    "desativado_em": "2027-01-02T09:42:44.424654-03:00",
+    "motivo": "No ar há mais de 3 dias (rotação)"
+  },
+  {
+    "id": "ml-liquidificador-mondial-550w",
+    "plataforma": "Mercado Livre",
+    "titulo": "Liquidificador Mondial Turbo Power 550W L-99 FR",
+    "desativado_em": "2027-01-02T09:42:44.424654-03:00",
+    "motivo": "No ar há mais de 3 dias (rotação)"
+  }
+]
